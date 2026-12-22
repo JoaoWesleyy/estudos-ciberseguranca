@@ -4,9 +4,6 @@ Repositório onde registro minha jornada em **cibersegurança**, com foco em **d
 
 > ⚠️ Todos os testes são feitos apenas no meu laboratório isolado ou em ambientes autorizados.
 
-## 👤 Sobre
-
-Estudante de Análise e Desenvolvimento de Sistemas (ADS), em transição para a área de segurança. Perfil: [JoaoWesleyy](https://github.com/JoaoWesleyy)
 
 ## 🧪 Laboratório
 
