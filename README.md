@@ -1,15 +1,15 @@
-# 🔐 Estudos de Cibersegurança
+# Estudos de Cibersegurança
 
 Repositório onde registro minha jornada em **cibersegurança**, com foco em **defesa (SOC/Blue Team)** e **pentest**. Cada estudo tem objetivo, comandos, resultados e um ponto de vista de defesa.
 
 > ⚠️ Todos os testes são feitos apenas no meu laboratório isolado ou em ambientes autorizados.
 
 
-## 🧪 Laboratório
+## Laboratório
 
 Rede isolada (*host-only*) no VirtualBox com Kali Linux, Windows 7 e Windows XP. Detalhes em [`laboratorio/topologia.md`](laboratorio/topologia.md).
 
-## 🗺️ Roteiro e progresso
+## Roteiro e progresso
 
 | Etapa | Tema | Status |
 |---|---|---|
@@ -19,11 +19,11 @@ Rede isolada (*host-only*) no VirtualBox com Kali Linux, Windows 7 e Windows XP.
 | 04 | Pentest: reconhecimento e segurança web | ⏳ Planejado |
 | 05 | Preparação para a CompTIA Security+ | ⏳ Planejado |
 
-## 📓 Anotações
+## Anotações
 
 - [Aula 1: Nmap e Wireshark no laboratório](01-redes/aula-01-nmap-wireshark.md)
 
-## 🧰 Ferramentas
+## Ferramentas
 
 Kali Linux · Nmap · Wireshark · VirtualBox · (em breve) Wazuh · Burp Suite
 
