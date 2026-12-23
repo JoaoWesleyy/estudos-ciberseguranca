@@ -74,14 +74,6 @@ Portas vistas no log: 554, 139, 135, 445 e 49152, entre 14:52:26 e 14:52:29.
 
 Os dois lados batem: o atacante vê "filtered" e o defensor vê "DROP". Os horários também batem (14:52 no Kali e no Windows), e por isso os relógios dos sistemas precisam estar sincronizados para investigar incidentes.
 
-## Log de autenticação no Kali
-
-```bash
-sudo journalctl -t sudo --no-pager | tail -20
-```
-
-Resultado: _(preencher com o que apareceu; procure a falha de autenticação do `sudo`)_
-
 ## O que aprendi
 
 - Um scan deixa rastro, mesmo quando o firewall bloqueia tudo.
