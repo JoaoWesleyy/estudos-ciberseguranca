@@ -87,7 +87,3 @@ Os dois lados batem: o atacante vê "filtered" e o defensor vê "DROP". Os horá
 - Centralizar logs em um SIEM e criar regras de detecção de varredura.
 - Sincronizar os relógios dos sistemas (NTP).
 - Um firewall que bloqueia ainda assim precisa de monitoramento: bloquear e registrar caminham juntos.
-
-## Próximo passo
-
-Aula 3: instalar o **Wazuh** no laboratório e fazer o scan gerar um alerta automático.
