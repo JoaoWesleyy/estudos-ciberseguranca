@@ -14,7 +14,7 @@ Rede isolada (*host-only*) no VirtualBox com Kali Linux, Windows 7 e Windows XP.
 | Etapa | Tema | Status |
 |---|---|---|
 | 01 | Redes (IP, portas, Nmap, Wireshark) | ✅ Aula 1 concluída |
-| 02 | Linux (terminal, permissões, logs) | 🔄 Em andamento |
+| 02 | Linux (terminal, permissões, logs) | ✅ Aula 2 concluída |
 | 03 | Defesa: logs, SIEM e Wazuh | ⏳ Próximo |
 | 04 | Pentest: reconhecimento e segurança web | ⏳ Planejado |
 | 05 | Preparação para a CompTIA Security+ | ⏳ Planejado |
