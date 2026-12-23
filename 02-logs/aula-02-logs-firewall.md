@@ -64,10 +64,6 @@ type %systemroot%\system32\LogFiles\Firewall\pfirewall.log | find "DROP" | find 
 
 Portas vistas no log: 554, 139, 135, 445 e 49152, entre 14:52:26 e 14:52:29.
 
-**Total de pacotes descartados vindos do Kali:** _(preencher com o resultado do `find /c`)_
-
-<!-- Adicione o print: ![log do firewall](imagens/pfirewall-log.png) -->
-
 ## Como o scan aparece no log (padrão de detecção)
 
 1. **Um mesmo IP de origem** tentando muitas portas de destino diferentes.
