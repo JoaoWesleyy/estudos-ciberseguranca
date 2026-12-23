@@ -77,7 +77,7 @@ O Nmap também identificou o nome da máquina (WESLEY-PC) sem nenhum login.
 ## O que aprendi
 
 - O **Nmap faz** a varredura e o **Wireshark observa** o tráfego que ela gera.
-- Portas **open** têm um serviço atendendo, **closed** respondem que não há serviço e **filtered** não respondem (geralmente firewall).
+- Portas **open** têm um serviço atendendo, **closed** respondem que não há serviço e **filtered** não respondem.
 - Um `ping` sem resposta não prova que a máquina está desligada.
 - Ter o IP permite descobrir portas e serviços (**reconhecimento**). Para invadir, ainda é preciso uma vulnerabilidade, uma credencial ou um erro de configuração.
 
@@ -88,7 +88,3 @@ O Nmap também identificou o nome da máquina (WESLEY-PC) sem nenhum login.
 - Quanto mais portas abertas, maior a superfície de ataque. Serviços desnecessários devem ser desativados.
 - O SMB (porta 445) é um dos serviços mais visados em Windows antigos, e foi o caminho do ransomware WannaCry em 2017.
 - Um mesmo IP tentando muitas portas em poucos segundos é o padrão de um **port scan**, e é o que um SOC procura nos logs.
-
-## Dúvidas
-
-- Como esse scan aparece em logs e em alertas de um SIEM? (próxima aula, com o Wazuh)
