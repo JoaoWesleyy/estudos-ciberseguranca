@@ -15,7 +15,7 @@ Rede isolada (*host-only*) no VirtualBox com Kali Linux, Windows 7 e Windows XP.
 |---|---|---|
 | 01 | Redes (IP, portas, Nmap, Wireshark) | ✅ Aula 1 concluída |
 | 02 | Linux (terminal, permissões, logs) | ✅ Aula 2 concluída |
-| 03 | Defesa: logs, SIEM e Wazuh | ⏳ Próximo |
+| 03 | Defesa: logs, SIEM e Wazuh | ✅ Próximo |
 | 04 | Pentest: reconhecimento e segurança web | ⏳ Planejado |
 | 05 | Preparação para a CompTIA Security+ | ⏳ Planejado |
 
@@ -23,6 +23,7 @@ Rede isolada (*host-only*) no VirtualBox com Kali Linux, Windows 7 e Windows XP.
 
 - [Aula 1: Nmap e Wireshark no laboratório](01-redes/aula-01-nmap-wireshark.md)
 - [Aula 2: logs e detecção de portas](02-logs/aula-02-logs-firewall.md)
+- [Aula 3: Detetor e port scan](03-dectcao/aula-03-detector-port-scan.md)
 
 ## Ferramentas
 
