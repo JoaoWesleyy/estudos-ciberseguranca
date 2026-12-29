@@ -33,8 +33,7 @@ Log analisado: 190 linhas, 185 `DROP`. A maior parte era tráfego automático de
 
 ### Experimento com o limite
 
-Com o limite da regra de 30 s em 10, o scan (12 portas) disparou o alerta. Com o limite em 13, passou despercebido. O código não mudou, só o número.
-<img width="621" height="130" alt="image" src="https://github.com/user-attachments/assets/37c63f2e-fd40-46ec-b322-b80f25c9a3a8" />
+Com o limite da regra de 30 s em 10, o scan (12 portas) disparou o alerta. Com o limite em 13, passou despercebido. O código não mudou, só o número. <img width="621" height="130" alt="image" src="https://github.com/user-attachments/assets/37c63f2e-fd40-46ec-b322-b80f25c9a3a8" />
 
 ## O que aprendi
 
