@@ -23,7 +23,7 @@ Rede isolada (*host-only*) no VirtualBox com Kali Linux, Windows 7 e Windows XP.
 
 - [Aula 1: Nmap e Wireshark no laboratório](01-redes/aula-01-nmap-wireshark.md)
 - [Aula 2: logs e detecção de portas](02-logs/aula-02-logs-firewall.md)
-- [Aula 3: Detetor e port scan](03-dectcao/aula-03-detector-port-scan.md)
+- [Aula 3: Detetor e port scan](03-dectcção/aula-03-detector-port-scan.md)
 
 ## Ferramentas
 
